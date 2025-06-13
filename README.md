@@ -2,19 +2,22 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Take in hand shell command sed to manipulate files
 
 ## Description
-TODO - How have you solved the problem?
+I use sed command to find the number 5 in input file and replace it with five
+
+
+1- Just find 5, replace with five and print the output without editing the input file: sed 's/\b5\b/five/g' my_first_sed.txt
+
+
+2- Find 5, replace with five and edit the input file in-place: sed -i 's/\b5\b/five/g my_first_sed_inplace.txt
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
 
-## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+## Usagecd
+"sed 's/\b5\b/five/g' my_first_sed.txt" to find and replace
+"sed -i 's/\b5\b/five/g my_first_sed_inplace.txt" to find, replace and edit the input file in-place
 
 ### The Core Team
 
